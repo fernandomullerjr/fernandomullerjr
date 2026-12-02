@@ -24,6 +24,11 @@ Kubernetes (EKS), AWS and Terraform/Atlantis, observability with OpenTelemetry, 
 I write in Portuguese at [devopsmind.com.br](https://devopsmind.com.br), with one rule: I only publish what I've actually run in production or tested myself.
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code revisando Terraform plan: acertos, erros e as pegadinhas](https://devopsmind.com.br/cloud-pt-br/claude-code-terraform-plan-review/)
+- [Docker Compose passo a passo para quem vem de VMs](https://devopsmind.com.br/kubernetes-pt-br/docker-compose-para-quem-vem-de-vms/)
+- [OpenCode Go vale a pena? Testei o plano de US$ 10/mês](https://devopsmind.com.br/linux-pt-br/opencode-go-vale-a-pena/)
+- [Kubernetes 1.37: o que quebra e quando chega no EKS](https://devopsmind.com.br/kubernetes-pt-br/kubernetes-1-37/)
+- [Cluster Kubernetes local com Kind: lab multi-node simples](https://devopsmind.com.br/kubernetes-pt-br/criar-cluster-kubernetes-local-kind/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect
